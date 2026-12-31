@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ma surprise</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surprise</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+    }
+    video {
+      width: 100%;
+      max-height: 100vh;
+    }
+  </style>
 </head>
-<body style="background:#171525;color:white;text-align:center;font-family:Arial">
-  <h1>💜 Une surprise pour toi</h1>
-  <img src="image.jpg" style="width:90%;max-width:450px;border-radius:20px">
-  <br>
-  <video src="Download (2).mp4" autoplay controls
-    style="width:90%;max-width:450px;margin-top:20px">
+<body>
+  <video autoplay playsinline controls>
+    <source src="Download%20%282%29.mp4" type="video/mp4">
   </video>
-  <p>Appuie sur ▶ si le son ne démarre pas.</p>
 </body>
 </html>
